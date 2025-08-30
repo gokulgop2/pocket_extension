@@ -1,0 +1,16 @@
+.pocket-save-button {
+  background-color: #22c55e; /* Your brand's green */
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.pocket-save-button:hover {
+  background-color: #16a34a; /* A darker green for hover */
+}
